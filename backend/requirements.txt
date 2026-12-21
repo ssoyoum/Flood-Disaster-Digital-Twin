@@ -4,5 +4,5 @@ pydantic==2.10.5
 shapely==2.0.6
 pytest==8.3.4
 httpx==0.28.1
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 lightgbm==4.7.0
